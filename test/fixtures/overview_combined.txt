@@ -1,0 +1,7 @@
+<table id="combined_table" class="vis overview_table"><tbody>
+  <tr><th>Dorf</th><th><img src="/graphic/unit/unit_spear.webp"></th><th><img src="/graphic/unit/unit_sword.webp"></th><th><img src="/graphic/unit/unit_axe.webp"></th><th><img src="/graphic/unit/unit_spy.webp"></th><th><img src="/graphic/unit/unit_light.webp"></th><th><img src="/graphic/unit/unit_heavy.webp"></th><th><img src="/graphic/unit/unit_ram.webp"></th><th><img src="/graphic/unit/unit_catapult.webp"></th><th><img src="/graphic/unit/unit_knight.webp"></th><th><img src="/graphic/unit/unit_snob.webp"></th></tr>
+  <tr class="row_a"><td><span class="quickedit-vn" data-id="1"><a href="/game.php?village=1&amp;screen=overview"><span class="quickedit-label">Dorf A (500|500) K55</span></a></span></td>
+    <td class="unit-item">100</td><td class="unit-item hidden">0</td><td class="unit-item">50</td><td class="unit-item">2</td><td class="unit-item">10</td><td class="unit-item">0</td><td class="unit-item">0</td><td class="unit-item">0</td><td class="unit-item">1</td><td class="unit-item">0</td></tr>
+  <tr class="row_b"><td><span class="quickedit-vn" data-id="2"><a href="/game.php?village=2&amp;screen=overview"><span class="quickedit-label">Dorf 1|2 (510|500) K55</span></a></span></td>
+    <td class="unit-item">0</td><td class="unit-item">0</td><td class="unit-item">0</td><td class="unit-item">0</td><td class="unit-item">1.000</td><td class="unit-item">0</td><td class="unit-item">0</td><td class="unit-item">0</td><td class="unit-item">0</td><td class="unit-item">0</td></tr>
+</tbody></table>

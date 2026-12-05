@@ -1,0 +1,17 @@
+<form action="/game.php?village=1&amp;screen=am_farm&amp;action=edit_all&amp;h=test" method="post"><table class="vis"><tbody>
+  <tr><td><a class="farm_icon farm_icon_a" href="#"></a></td></tr>
+  <tr><td><input type="hidden" name="template[11][id]" value="11"><input type="text" name="spear[11]" value="0"><input type="text" name="light[11]" value="5"></td></tr>
+  <tr><td><a class="farm_icon farm_icon_b decoration" href="#"></a></td></tr>
+  <tr><td><input type="hidden" name="template[12][id]" value="12"><input type="text" name="spear[12]" value="0"><input type="text" name="light[12]" value="20"></td></tr>
+</tbody></table></form>
+<table id="plunder_list" class="vis"><tbody>
+  <tr><th>Bericht</th><th>Dorf</th><th>Entfernung</th><th>A</th><th>B</th></tr>
+  <tr id="village_101"><td><img src="/graphic/dots/green.webp"><img src="/graphic/max_loot/1.webp"></td><td><a href="/game.php?screen=report&amp;mode=all&amp;view=1">Barbarendorf (501|500) K55</a></td><td>1</td>
+      <td><a class="farm_village_101 farm_icon farm_icon_a" href="#"></a></td><td><a class="farm_village_101 farm_icon farm_icon_b" href="#"></a></td></tr>
+  <tr id="village_102"><td><img src="/graphic/dots/red.webp"></td><td><a href="#">Barbarendorf (502|500) K55</a></td><td>2</td>
+      <td><a class="farm_icon farm_icon_a" href="#"></a></td><td><a class="farm_icon farm_icon_b" href="#"></a></td></tr>
+  <tr id="village_103"><td><img src="/graphic/dots/yellow.webp"><img src="/graphic/command/attack.webp"></td><td><a href="#">Barbarendorf (503|500) K55</a></td><td>3</td>
+      <td><a class="farm_icon farm_icon_a" href="#"></a></td><td><a class="farm_icon farm_icon_b" href="#"></a></td></tr>
+  <tr id="village_104"><td><img src="/graphic/dots/green.webp"></td><td><a href="#">Barbarendorf (540|500) K55</a></td><td>40</td>
+      <td><a class="farm_icon farm_icon_a" href="#"></a></td><td><a class="farm_icon farm_icon_b" href="#"></a></td></tr>
+</tbody></table>

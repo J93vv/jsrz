@@ -1,0 +1,25 @@
+{
+  "name": "phis-tw-scripts",
+  "private": true,
+  "description": "Quick bar scripts for Tribal Wars: farms and scavenging for all villages, one click per action",
+  "author": "PhiS",
+  "license": "MIT",
+  "homepage": "https://github.com/J93vv/jsrz",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "check": "npm run typecheck && npm test && npm run build && npm run e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/jsdom": "30.0.0",
+    "@types/node": "26.6.11",
+    "esbuild": "0.28.2",
+    "jsdom": "31.0.1",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
