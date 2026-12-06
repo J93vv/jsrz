@@ -1,0 +1,9 @@
+<div id="ally_content">
+<a href="/game.php?village=1&amp;screen=ally&amp;mode=invite" class="float_right">Invite</a>
+<table class="vis" width="100%">
+<tr><th>Name</th><th>Rank</th><th>Points</th><th>Villages</th></tr>
+<tr><td><a href="/game.php?village=1&amp;screen=info_player&amp;id=42">Player A</a></td><td>12</td><td>21<span class="grey">.</span>500</td><td>3</td></tr>
+<tr><td><a href="/game.php?village=1&amp;screen=info_player&amp;id=43">Player, B</a></td><td>30</td><td>9<span class="grey">.</span>100</td><td>1</td></tr>
+<tr><td colspan="4">2 members</td></tr>
+</table>
+</div>

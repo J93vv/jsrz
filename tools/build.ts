@@ -9,12 +9,14 @@ import { build } from 'esbuild';
 import { readFileSync, statSync, writeFileSync } from 'node:fs';
 import { VERSION as FARM_VERSION } from '../src/phis-mass-farm/version.ts';
 import { VERSION as SCAVENGE_VERSION } from '../src/phis-mass-scavenge/version.ts';
+import { VERSION as TRIBE_VERSION } from '../src/phis-tribe-troops/version.ts';
 
 const pkg = JSON.parse(readFileSync('package.json', 'utf8')) as { author: string; homepage?: string; license: string };
 
 const SCRIPTS = [
   { name: 'phis-mass-farm', version: FARM_VERSION, about: 'Farm assistant: farms for all villages, one click per farm.' },
   { name: 'phis-mass-scavenge', version: SCAVENGE_VERSION, about: 'Mass scavenging for all villages, one click per group.' },
+  { name: 'phis-tribe-troops', version: TRIBE_VERSION, about: 'Troops of all tribe members, village by village, as CSV.' },
 ];
 
 // No code created from strings in a built script.

@@ -1,0 +1,6 @@
+<div id="ally_content">
+<form action="/game.php?village=1&amp;screen=ally&amp;mode=members_troops" method="get">
+<select name="player_id"><option value="43" selected="selected">Player, B</option></select>
+</form>
+<p class="error">This player does not share troop information with the tribe.</p>
+</div>

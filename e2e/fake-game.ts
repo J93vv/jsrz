@@ -66,6 +66,11 @@ function page(url: URL): string {
     fake = FAKES.scavenge_mass;
   }
   if (screen === 'overview_villages' && mode === 'combined') body = fixture('overview_combined');
+  if (screen === 'ally') {
+    // members page; player 42 shares troops, every other member does not
+    const shared = url.searchParams.get('player_id') === '42';
+    body = fixture(mode === 'members_troops' || mode === 'members_defense' ? (shared ? `ally_${mode}` : 'ally_not_shared') : 'ally_members');
+  }
   const script = fake ? `${pushLog}\n(${fake})();` : '';
   return `<!doctype html><html><head><meta charset="utf-8"><title>Fake game</title>
 <script>window.game_data = ${JSON.stringify(gameData)};</script></head>
@@ -83,7 +88,9 @@ export const outsideRequests = (p: Page) => outside.get(p) ?? [];
 /** Answers every request to ORIGIN from the fake game and blocks all others. */
 export async function openFakeGame(p: Page): Promise<void> {
   outside.set(p, []);
-  p.on('request', (r) => { if (!r.url().startsWith(`${ORIGIN}/`) && !r.url().startsWith('data:')) outside.get(p)!.push(r.url()); });
+  // data: and blob: URLs stay in the browser (a blob: URL is a download the script made)
+  const local = (u: string) => u.startsWith(`${ORIGIN}/`) || u.startsWith('data:') || u.startsWith(`blob:${ORIGIN}/`);
+  p.on('request', (r) => { if (!local(r.url())) outside.get(p)!.push(r.url()); });
   // Playwright tries routes in reverse order: this catch-all registered first
   // only gets what the fake game route below does not answer.
   await p.route('**/*', (route) => route.abort('blockedbyclient'));

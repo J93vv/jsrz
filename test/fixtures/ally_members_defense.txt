@@ -1,0 +1,13 @@
+<div id="ally_content">
+<table class="vis w100">
+<tr><th>Village</th><th></th><th><img src="/graphic/unit/unit_spear.webp" alt=""></th><th><img src="/graphic/unit/unit_sword.webp" alt=""></th><th><img src="/graphic/unit/unit_axe.webp" alt=""></th><th><img src="/graphic/unit/unit_spy.webp" alt=""></th><th><img src="/graphic/unit/unit_light.webp" alt=""></th><th><img src="/graphic/unit/unit_heavy.webp" alt=""></th><th><img src="/graphic/unit/unit_ram.webp" alt=""></th><th><img src="/graphic/unit/unit_catapult.webp" alt=""></th><th><img src="/graphic/unit/unit_knight.webp" alt=""></th><th><img src="/graphic/unit/unit_snob.webp" alt=""></th></tr>
+<tr><td rowspan="2"><a href="/game.php?village=1&amp;screen=info_village&amp;id=1">001 Home (500|500) K55</a></td><td>in the village</td>
+<td class="">3<span class="grey">.</span>200</td><td class="">2<span class="grey">.</span>000</td><td class="">6<span class="grey">.</span>000</td><td class="">50</td><td class="">2<span class="grey">.</span>500</td><td class="">400</td><td class="">300</td><td class="">50</td><td class="">1</td><td class="hidden">0</td></tr>
+<tr><td>en route</td>
+<td class="">500</td><td class="">500</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td></tr>
+<tr><td rowspan="2"><a href="/game.php?village=1&amp;screen=info_village&amp;id=2">Second (510|499) K45</a></td><td>in the village</td>
+<td class="">9<span class="grey">.</span>000</td><td class="">8<span class="grey">.</span>000</td><td class="hidden">0</td><td class="">100</td><td class="hidden">0</td><td class="">1<span class="grey">.</span>000</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td></tr>
+<tr><td>en route</td>
+<td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td><td class="hidden">0</td></tr>
+</table>
+</div>
