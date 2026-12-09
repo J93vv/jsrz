@@ -5,9 +5,6 @@ import { BOT_CHECK_SELECTORS } from './http';
 
 type Props = Record<string, string | number | boolean>;
 
-/** Shown in every panel heading. */
-export const AUTHOR = 'PhiS';
-
 /** Creates an element. `role` and `aria-*` become attributes, everything else is set as a property. */
 export function el<K extends keyof HTMLElementTagNameMap>(tag: K, props: Props = {}, ...kids: (Node | string)[]): HTMLElementTagNameMap[K] {
   const e = document.createElement(tag);
@@ -39,11 +36,11 @@ export function errorText(r: unknown): string {
 /**
  * Shows the panel of a script on top of the game's content, replacing the
  * panel of an earlier start. `id` is the script's name; the heading is
- * "<title> <version> by <AUTHOR>" and the panel is a region named `title`.
+ * "<title> <version>" and the panel is a region named `title`.
  */
 export function openPanel(id: string, title: string, version: string, ...kids: Node[]): HTMLElement {
   document.getElementById(id)?.remove();
-  const panel = el('section', { id, className: 'vis', 'aria-label': title }, el('h4', { textContent: `${title} ${version} by ${AUTHOR}` }), ...kids);
+  const panel = el('section', { id, className: 'vis', 'aria-label': title }, el('h4', { textContent: `${title} ${version}` }), ...kids);
   panel.style.marginBottom = '10px';
   (document.getElementById('content_value') ?? document.body).prepend(panel);
   return panel;

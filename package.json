@@ -1,8 +1,7 @@
 {
-  "name": "phis-tw-scripts",
+  "name": "tw-quickbar-scripts",
   "private": true,
-  "description": "Quick bar scripts for Tribal Wars: farms and scavenging for all villages, one click per action",
-  "author": "PhiS",
+  "description": "Quick bar scripts for Tribal Wars: farming, scavenging and tribe troops for all villages, one click per action",
   "license": "MIT",
   "homepage": "https://github.com/J93vv/jsrz",
   "type": "module",

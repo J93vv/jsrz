@@ -7,16 +7,16 @@
 // Usage: node tools/build.ts
 import { build } from 'esbuild';
 import { readFileSync, statSync, writeFileSync } from 'node:fs';
-import { VERSION as FARM_VERSION } from '../src/phis-mass-farm/version.ts';
-import { VERSION as SCAVENGE_VERSION } from '../src/phis-mass-scavenge/version.ts';
-import { VERSION as TRIBE_VERSION } from '../src/phis-tribe-troops/version.ts';
+import { VERSION as FARM_VERSION } from '../src/mass-farm/version.ts';
+import { VERSION as SCAVENGE_VERSION } from '../src/mass-scavenge/version.ts';
+import { VERSION as TRIBE_VERSION } from '../src/tribe-troops/version.ts';
 
-const pkg = JSON.parse(readFileSync('package.json', 'utf8')) as { author: string; homepage?: string; license: string };
+const pkg = JSON.parse(readFileSync('package.json', 'utf8')) as { homepage?: string; license: string };
 
 const SCRIPTS = [
-  { name: 'phis-mass-farm', version: FARM_VERSION, about: 'Farm assistant: farms for all villages, one click per farm.' },
-  { name: 'phis-mass-scavenge', version: SCAVENGE_VERSION, about: 'Mass scavenging for all villages, one click per group.' },
-  { name: 'phis-tribe-troops', version: TRIBE_VERSION, about: 'Troops of all tribe members, village by village, as CSV.' },
+  { name: 'mass-farm', version: FARM_VERSION, about: 'Farm assistant: farms for all villages, one click per farm.' },
+  { name: 'mass-scavenge', version: SCAVENGE_VERSION, about: 'Mass scavenging for all villages, one click per group.' },
+  { name: 'tribe-troops', version: TRIBE_VERSION, about: 'Troops of all tribe members, village by village, as CSV.' },
 ];
 
 // No code created from strings in a built script.
@@ -49,13 +49,13 @@ for (const s of SCRIPTS) {
   const banner = [
     `// ${s.name} ${s.version}`,
     `// ${s.about}`,
-    `// By ${pkg.author}. License: ${pkg.license}.${pkg.homepage ? ` Source: ${pkg.homepage}` : ''}`,
+    `// License: ${pkg.license}.${pkg.homepage ? ` Source: ${pkg.homepage}` : ''}`,
   ].join('\n');
   await build({ ...options(s.name), outfile: file, banner: { js: banner } });
 
   const min = await build({ ...options(s.name), write: false, minify: true });
   // A block comment: a line comment would hide the rest of the one-line link.
-  const code = `/*${s.name} ${s.version} by ${pkg.author}*/${min.outputFiles[0]!.text.trim()}`;
+  const code = `/*${s.name} ${s.version}*/${min.outputFiles[0]!.text.trim()}`;
   const link = `dist/${s.name}.quickbar.txt`;
   writeFileSync(link, `${quickbarLink(code)}\n`);
 
